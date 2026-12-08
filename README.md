@@ -30,3 +30,10 @@ Niveaux : 2
 0  collèges             173      110.8     69.1    154.1
 1    lycées             115      112.1     69.6    153.3
 ```
+## Résultats
+```bash
+niveau,etablissements,ips_moyen,ips_min,ips_max
+collèges,173,110.8,69.1,154.1
+lycées,115,112.1,69.6,153.3
+
+"Il y a plus de collèges que de lycées dans le Rhône, mais un ips moyen equivalent. Ce qui signifie qu'il y a plus d'oseille dans les lycées"
